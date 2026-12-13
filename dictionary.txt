@@ -1,0 +1,114 @@
+Sample dictionary contains 28 words
+
+apple;
+n;
+The round fruit of a tree of the rose family, with crisp flesh and red or green skin.;
+
+brave;
+adj;
+Ready to face and endure danger or pain; showing courage.;
+
+bridge;
+n;
+A structure carrying a road or path across a river, road or other obstacle.;
+
+calm;
+adj;
+Not showing or feeling nervousness, anger or other strong emotions.;
+
+castle;
+n;
+A large building, typically of the medieval period, fortified against attack.;
+
+dance;
+v;
+To move rhythmically to music, typically following a set sequence of steps.;
+
+garden;
+n;
+A piece of ground used to grow flowers, fruit or vegetables.;
+
+gentle;
+adj;
+Having or showing a mild, kind or tender temperament.;
+
+harbor;
+n;
+A place on the coast where vessels may find shelter.;
+
+island;
+n;
+A piece of land surrounded by water.;
+
+journey;
+n;
+An act of travelling from one place to another.;
+
+kettle;
+n;
+A container with a lid, spout and handle, used for boiling water.;
+
+lantern;
+n;
+A lamp with a transparent case protecting the flame or bulb.;
+
+meadow;
+n;
+A piece of grassland, especially one used for hay.;
+
+nimble;
+adj;
+Quick and light in movement or action.;
+
+orbit;
+n;
+The curved path of a celestial object around a star, planet or moon.;
+
+planet;
+n;
+A large body in space that moves in an orbit around a star.;
+
+quiet;
+adj;
+Making little or no noise.;
+
+river;
+n;
+A large natural stream of water flowing to the sea, a lake or another river.;
+
+silver;
+n;
+A shiny grey-white precious metal.;
+
+stone;
+n;
+Hard, solid, non-metallic mineral matter of which rock is made.;
+
+thunder;
+n;
+A loud rumbling noise heard after a lightning flash.;
+
+travel;
+v;
+To make a journey, typically of some length.;
+
+valley;
+n;
+A low area of land between hills or mountains.;
+
+wander;
+v;
+To walk or move in a leisurely or aimless way.;
+
+winter;
+n;
+The coldest season of the year.;
+
+yellow;
+adj;
+Of the colour between green and orange in the spectrum.;
+
+zebra;
+n;
+An African wild horse with black-and-white stripes.;
+
